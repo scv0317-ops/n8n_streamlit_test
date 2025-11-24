@@ -11,7 +11,7 @@ st.set_page_config(
 )
 
 # N8N 웹훅 URL
-N8N_WEBHOOK_URL = "https://oseongmin.app.n8n.cloud/webhook-test/72ede4b7-2501-4952-88d8-ec7ade349d8e"
+N8N_WEBHOOK_URL = "https://oseongmin.app.n8n.cloud/webhook/72ede4b7-2501-4952-88d8-ec7ade349d8e"
 
 # 세션 상태 초기화
 if "messages" not in st.session_state:
